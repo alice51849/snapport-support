@@ -1,15 +1,11 @@
 # Snapport: Photo Size & Print
 
-> Snapport crops your own portrait photos to the exact size you pick and lays out copies for printing at home.
+> Snapport crops your photos to common print and screen sizes, and arranges different photos on one sheet for printing at home.
 
-- Sizes: 12 ready-made sizes from 2 × 2 in and 35 × 45 mm to 50 × 70 mm, or any custom size in mm, inches or pixels.
-- Face guides: on-device face detection with head-top, eye-line and chin guides.
-- Print: several copies on one 4×6 in, A4 or Letter sheet, with cut guides. Export JPEG, PNG or PDF.
-- Privacy: no account, no ads, no tracking; photos never leave the device.
-
-App Store: https://apps.apple.com/app/id6780575828
-Support: hourstag.app@gmail.com
-
-## Support
-
-- [Help, FAQ and troubleshooting](https://open.cait518.cc/snapport-support/help.html)
+- Print sizes (inches): 3.5×5, 4×6, 5×7, 6×8, 8×10, 11×14, 4×4, 8×8
+- Screen sizes (pixels): 1080×1080, 1080×1350, 1080×1920, 1920×1080
+- Crop: thirds grid, straighten, 90° turns, original ratio or free crop.
+- Print: different photos on one 4×6 in, A4 or Letter sheet, optional cut guides. Export JPEG, PNG or PDF.
+- Privacy: no account, no ads, no tracking, no upload.
+- Price model: paid upfront, no in-app purchases.
+- App Store: https://apps.apple.com/app/id6780575828

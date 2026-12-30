@@ -1,6 +1,6 @@
 {
-  "name": "Snapport: Passport & ID Photos",
-  "short_name": "Snapport: Passport & ID Photos",
+  "name": "Snapport: Photo Size & Print",
+  "short_name": "Snapport",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
